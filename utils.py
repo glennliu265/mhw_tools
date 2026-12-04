@@ -125,7 +125,7 @@ def combine_consecutive_events(timeseries,event_indices,positive,tol=1,verbose=T
     # Make some adjustments based on the tolerance
     # Note: Asssumes timeseries has an even number of years or is evenly divisible...
     # Copied from [GOA_Event_Combine_Testing.ipynb] on 2026.10.13
-    if type(tol) != int or type(tol) != float: # Tolerance is NOT just 1 value
+    if type(tol) != int: # Tolerance is NOT just 1 value
         use_efolding = True
         if len(tol) == 12: # Monthly E-Folding Tolerance
             # Tolerance Applied by Month
@@ -433,7 +433,7 @@ def combine_consecutive_events_old(timeseries,event_indices,positive,tol=1,verbo
     # Make some adjustments based on the tolerance
     # Note: Asssumes timeseries has an even number of years or is evenly divisible...
     # Copied from [GOA_Event_Combine_Testing.ipynb] on 2026.10.13
-    if type(tol) != int or type(tol) != float: # Tolerance is NOT just 1 value
+    if type(tol) != int: # Tolerance is NOT just 1 value
         use_efolding = True
         if len(tol) == 12: # Monthly E-Folding Tolerance
             # Tolerance Applied by Month
